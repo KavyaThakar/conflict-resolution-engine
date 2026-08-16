@@ -1,0 +1,66 @@
+[
+  {
+    "event_id": "c-001",
+    "timestamp": "2026-01-15T11:00:00.000Z",
+    "source_type": "audio",
+    "user_id": "kavya",
+    "content": "hello",
+    "confidence": 0.75
+  },
+  {
+    "event_id": "c-002",
+    "timestamp": "2026-01-15T11:00:00.100Z",
+    "source_type": "gesture",
+    "user_id": "kavya",
+    "content": "hello",
+    "confidence": 0.9
+  },
+  {
+    "event_id": "c-002",
+    "timestamp": "2026-01-15T11:00:00.100Z",
+    "source_type": "gesture",
+    "user_id": "kavya",
+    "content": "hello",
+    "confidence": 0.9
+  },
+  {
+    "event_id": "c-005",
+    "timestamp": "2026-01-15T11:00:12.000Z",
+    "source_type": "gesture",
+    "user_id": "kavya",
+    "content": "thinking",
+    "confidence": 0.3
+  },
+  {
+    "event_id": "c-003",
+    "timestamp": "2026-01-15T11:00:03.000Z",
+    "source_type": "gesture",
+    "user_id": "guest_7",
+    "content": "bye",
+    "confidence": 0.99
+  },
+  {
+    "event_id": "c-004",
+    "timestamp": "2026-01-15T11:00:12.300Z",
+    "source_type": "audio",
+    "user_id": "kavya",
+    "content": "worry",
+    "confidence": 0.55
+  },
+  {
+    "event_id": "c-006",
+    "timestamp": "not-valid",
+    "source_type": "gesture",
+    "user_id": "kavya",
+    "content": "broken",
+    "confidence": 0.5
+  },
+  {
+    "event_id": "c-007",
+    "timestamp": "2026-01-15T11:00:12.450Z",
+    "source_type": "gesture",
+    "user_id": "kavya",
+    "content": "high_five",
+    "confidence": 0.82
+  }
+]

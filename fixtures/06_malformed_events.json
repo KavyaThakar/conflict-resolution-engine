@@ -1,0 +1,49 @@
+[
+  {
+    "event_id": "evt-501",
+    "timestamp": "2026-01-15T10:25:00.000Z",
+    "source_type": "gesture",
+    "user_id": "kavya",
+    "content": "worry",
+    "confidence": 0.7
+  },
+  {
+    "event_id": "evt-502",
+    "timestamp": "not-a-real-timestamp",
+    "source_type": "gesture",
+    "user_id": "kavya",
+    "content": "scared",
+    "confidence": 0.6
+  },
+  {
+    "event_id": "evt-503",
+    "timestamp": "2026-01-15T10:25:05.000Z",
+    "source_type": "carrier_pigeon",
+    "user_id": "kavya",
+    "content": "shocked",
+    "confidence": 0.6
+  },
+  {
+    "event_id": "evt-504",
+    "timestamp": "2026-01-15T10:25:10.000Z",
+    "source_type": "audio",
+    "user_id": "kavya",
+    "content": "sleepy",
+    "confidence": 1.7
+  },
+  {
+    "timestamp": "2026-01-15T10:25:15.000Z",
+    "source_type": "audio",
+    "user_id": "kavya",
+    "content": "missing event_id",
+    "confidence": 0.5
+  },
+  {
+    "event_id": "evt-506",
+    "timestamp": "2026-01-15T10:25:20.000Z",
+    "source_type": "audio",
+    "user_id": "kavya",
+    "content": "done",
+    "confidence": 0.5
+  }
+]

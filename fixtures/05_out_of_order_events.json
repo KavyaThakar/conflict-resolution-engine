@@ -1,0 +1,26 @@
+[
+  {
+    "event_id": "evt-403",
+    "timestamp": "2026-01-15T10:20:10.000Z",
+    "source_type": "gesture",
+    "user_id": "kavya",
+    "content": "cheering",
+    "confidence": 0.8
+  },
+  {
+    "event_id": "evt-401",
+    "timestamp": "2026-01-15T10:20:00.000Z",
+    "source_type": "gesture",
+    "user_id": "kavya",
+    "content": "hello",
+    "confidence": 0.7
+  },
+  {
+    "event_id": "evt-402",
+    "timestamp": "2026-01-15T10:20:05.000Z",
+    "source_type": "audio",
+    "user_id": "kavya",
+    "content": "thinking",
+    "confidence": 0.65
+  }
+]

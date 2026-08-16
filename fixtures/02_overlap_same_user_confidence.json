@@ -1,0 +1,26 @@
+[
+  {
+    "event_id": "evt-101",
+    "timestamp": "2026-01-15T10:05:00.000Z",
+    "source_type": "gesture",
+    "user_id": "kavya",
+    "content": "sorry",
+    "confidence": 0.55
+  },
+  {
+    "event_id": "evt-102",
+    "timestamp": "2026-01-15T10:05:00.200Z",
+    "source_type": "gesture",
+    "user_id": "kavya",
+    "content": "thank_you",
+    "confidence": 0.92
+  },
+  {
+    "event_id": "evt-103",
+    "timestamp": "2026-01-15T10:05:00.350Z",
+    "source_type": "gesture",
+    "user_id": "kavya",
+    "content": "bye",
+    "confidence": 0.40
+  }
+]
