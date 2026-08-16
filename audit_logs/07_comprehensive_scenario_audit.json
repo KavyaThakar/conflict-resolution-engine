@@ -1,0 +1,215 @@
+[
+  {
+    "sequence": 1,
+    "event_id": "c-001",
+    "input_event": {
+      "event_id": "c-001",
+      "timestamp": "2026-01-15T11:00:00.000Z",
+      "source_type": "audio",
+      "user_id": "kavya",
+      "content": "hello",
+      "confidence": 0.75
+    },
+    "decision": "accepted",
+    "reason": "no active event yet; accepted as initial state",
+    "state_after": {
+      "version": 1,
+      "current_event_id": "c-001",
+      "user_id": "kavya",
+      "source_type": "audio",
+      "content": "hello",
+      "confidence": 0.75,
+      "timestamp": "2026-01-15T11:00:00.000Z"
+    }
+  },
+  {
+    "sequence": 2,
+    "event_id": "c-002",
+    "input_event": {
+      "event_id": "c-002",
+      "timestamp": "2026-01-15T11:00:00.100Z",
+      "source_type": "gesture",
+      "user_id": "kavya",
+      "content": "hello",
+      "confidence": 0.9
+    },
+    "decision": "accepted",
+    "reason": "source conflict: gesture confidence 0.90 > 0.7, gesture wins over audio",
+    "state_after": {
+      "version": 2,
+      "current_event_id": "c-002",
+      "user_id": "kavya",
+      "source_type": "gesture",
+      "content": "hello",
+      "confidence": 0.9,
+      "timestamp": "2026-01-15T11:00:00.100Z"
+    },
+    "related_event_id": "c-001"
+  },
+  {
+    "sequence": 3,
+    "event_id": "c-001",
+    "input_event": {
+      "event_id": "c-001",
+      "timestamp": "2026-01-15T11:00:00.000Z",
+      "source_type": "audio",
+      "user_id": "kavya",
+      "content": "hello",
+      "confidence": 0.75
+    },
+    "decision": "replaced",
+    "reason": "superseded by c-002: source conflict: gesture confidence 0.90 > 0.7, gesture wins over audio",
+    "state_after": {
+      "version": 2,
+      "current_event_id": "c-002",
+      "user_id": "kavya",
+      "source_type": "gesture",
+      "content": "hello",
+      "confidence": 0.9,
+      "timestamp": "2026-01-15T11:00:00.100Z"
+    },
+    "related_event_id": "c-002"
+  },
+  {
+    "sequence": 4,
+    "event_id": "c-003",
+    "input_event": {
+      "event_id": "c-003",
+      "timestamp": "2026-01-15T11:00:03.000Z",
+      "source_type": "gesture",
+      "user_id": "guest_7",
+      "content": "bye",
+      "confidence": 0.99
+    },
+    "decision": "accepted",
+    "reason": "no temporal overlap with active event c-002 (\u0394t=2900ms > 500ms window)",
+    "state_after": {
+      "version": 3,
+      "current_event_id": "c-003",
+      "user_id": "guest_7",
+      "source_type": "gesture",
+      "content": "bye",
+      "confidence": 0.99,
+      "timestamp": "2026-01-15T11:00:03.000Z"
+    }
+  },
+  {
+    "sequence": 5,
+    "event_id": "c-005",
+    "input_event": {
+      "event_id": "c-005",
+      "timestamp": "2026-01-15T11:00:12.000Z",
+      "source_type": "gesture",
+      "user_id": "kavya",
+      "content": "thinking",
+      "confidence": 0.3
+    },
+    "decision": "accepted",
+    "reason": "no temporal overlap with active event c-003 (\u0394t=9000ms > 500ms window)",
+    "state_after": {
+      "version": 4,
+      "current_event_id": "c-005",
+      "user_id": "kavya",
+      "source_type": "gesture",
+      "content": "thinking",
+      "confidence": 0.3,
+      "timestamp": "2026-01-15T11:00:12.000Z"
+    }
+  },
+  {
+    "sequence": 6,
+    "event_id": "c-004",
+    "input_event": {
+      "event_id": "c-004",
+      "timestamp": "2026-01-15T11:00:12.300Z",
+      "source_type": "audio",
+      "user_id": "kavya",
+      "content": "worry",
+      "confidence": 0.55
+    },
+    "decision": "accepted",
+    "reason": "source conflict: gesture confidence 0.30 <= 0.7, audio wins by default",
+    "state_after": {
+      "version": 5,
+      "current_event_id": "c-004",
+      "user_id": "kavya",
+      "source_type": "audio",
+      "content": "worry",
+      "confidence": 0.55,
+      "timestamp": "2026-01-15T11:00:12.300Z"
+    },
+    "related_event_id": "c-005"
+  },
+  {
+    "sequence": 7,
+    "event_id": "c-005",
+    "input_event": {
+      "event_id": "c-005",
+      "timestamp": "2026-01-15T11:00:12.000Z",
+      "source_type": "gesture",
+      "user_id": "kavya",
+      "content": "thinking",
+      "confidence": 0.3
+    },
+    "decision": "replaced",
+    "reason": "superseded by c-004: source conflict: gesture confidence 0.30 <= 0.7, audio wins by default",
+    "state_after": {
+      "version": 5,
+      "current_event_id": "c-004",
+      "user_id": "kavya",
+      "source_type": "audio",
+      "content": "worry",
+      "confidence": 0.55,
+      "timestamp": "2026-01-15T11:00:12.300Z"
+    },
+    "related_event_id": "c-004"
+  },
+  {
+    "sequence": 8,
+    "event_id": "c-007",
+    "input_event": {
+      "event_id": "c-007",
+      "timestamp": "2026-01-15T11:00:12.450Z",
+      "source_type": "gesture",
+      "user_id": "kavya",
+      "content": "high_five",
+      "confidence": 0.82
+    },
+    "decision": "accepted",
+    "reason": "source conflict: gesture confidence 0.82 > 0.7, gesture wins over audio",
+    "state_after": {
+      "version": 6,
+      "current_event_id": "c-007",
+      "user_id": "kavya",
+      "source_type": "gesture",
+      "content": "high_five",
+      "confidence": 0.82,
+      "timestamp": "2026-01-15T11:00:12.450Z"
+    },
+    "related_event_id": "c-004"
+  },
+  {
+    "sequence": 9,
+    "event_id": "c-004",
+    "input_event": {
+      "event_id": "c-004",
+      "timestamp": "2026-01-15T11:00:12.300Z",
+      "source_type": "audio",
+      "user_id": "kavya",
+      "content": "worry",
+      "confidence": 0.55
+    },
+    "decision": "replaced",
+    "reason": "superseded by c-007: source conflict: gesture confidence 0.82 > 0.7, gesture wins over audio",
+    "state_after": {
+      "version": 6,
+      "current_event_id": "c-007",
+      "user_id": "kavya",
+      "source_type": "gesture",
+      "content": "high_five",
+      "confidence": 0.82,
+      "timestamp": "2026-01-15T11:00:12.450Z"
+    },
+    "related_event_id": "c-007"
+  }
+]
